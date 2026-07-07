@@ -119,7 +119,27 @@ export default function UploadScreen({ onUpload, error }) {
         </button>
       )}
 
-      <div className="mt-10">
+      {/* ============================================================
+          AD BANNER PLACEHOLDER
+          Replace the content inside this div with your AdSense or
+          other ad network code. Example:
+          <ins class="adsbygoogle" ... data-ad-slot="XXXXXXXX"></ins>
+          <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+          ============================================================ */}
+      <div
+        id="ad-banner-top"
+        className="mt-6 w-full rounded-2xl border border-dashed border-white/15 bg-white/[0.03] overflow-hidden"
+        style={{ minHeight: '90px' }}
+      >
+        {/* --- PLACEHOLDER LABEL (remove when inserting real ad code) --- */}
+        <div className="flex flex-col items-center justify-center h-full py-5 gap-1 select-none pointer-events-none">
+          <span className="text-xs font-semibold uppercase tracking-widest text-white/20">Advertisement</span>
+          <span className="text-[10px] text-white/12 text-white/10">Banner Ad · 320×90 / Responsive</span>
+        </div>
+        {/* --- END PLACEHOLDER — insert real ad code above this line --- */}
+      </div>
+
+      <div className="mt-8">
         <h3 className="text-sm font-semibold text-white/40 uppercase tracking-wider text-center mb-4">Kaise kaam karta hai?</h3>
         <div className="grid gap-3">
           {[
